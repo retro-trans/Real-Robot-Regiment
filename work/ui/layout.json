@@ -1,0 +1,205 @@
+{
+ "_note": "rect = x,y,width,height in the 640x480 screenshot (game draws 640x448; y*448/480). source = RRR.DAT file.texture name, or the drawing code",
+ "title": {
+  "elements": [
+   {
+    "id": "logo",
+    "rect": [
+     92,
+     44,
+     440,
+     330
+    ],
+    "source": "file 0 (kept)"
+   },
+   {
+    "id": "menu item",
+    "rect": [
+     194,
+     381,
+     252,
+     32
+    ],
+    "source": "original English art"
+   }
+  ]
+ },
+ "option": {
+  "elements": [
+   {
+    "id": "items",
+    "rect": [
+     34,
+     136,
+     302,
+     190
+    ],
+    "source": "original English art"
+   },
+   {
+    "id": "help optmes00-03",
+    "rect": [
+     34,
+     344,
+     574,
+     102
+    ],
+    "source": "file 10"
+   }
+  ]
+ },
+ "memory_card": {
+  "elements": [
+   {
+    "id": "menu",
+    "rect": [
+     96,
+     130,
+     160,
+     128
+    ],
+    "source": "original English art"
+   },
+   {
+    "id": "message m00-m22",
+    "rect": [
+     34,
+     292,
+     574,
+     154
+    ],
+    "source": "files 3,4,8"
+   }
+  ]
+ },
+ "unit_select": {
+  "elements": [
+   {
+    "id": "stage name",
+    "rect": [
+     96,
+     30,
+     226,
+     46
+    ],
+    "source": "file 265"
+   },
+   {
+    "id": "sortie label",
+    "rect": [
+     18,
+     98,
+     124,
+     28
+    ],
+    "source": "file 265"
+   },
+   {
+    "id": "unit name cs_np",
+    "rect": [
+     146,
+     340,
+     220,
+     28
+    ],
+    "source": "file 265, shown at half height"
+   }
+  ]
+ },
+ "mission_title": {
+  "elements": [
+   {
+    "id": "stage panel",
+    "rect": [
+     198,
+     180,
+     246,
+     60
+    ],
+    "source": "files 126-138"
+   },
+   {
+    "id": "player name",
+    "rect": [
+     158,
+     34,
+     72,
+     18
+    ],
+    "source": "opsm_s"
+   },
+   {
+    "id": "ally names",
+    "rect": [
+     32,
+     428,
+     230,
+     18
+    ],
+    "source": "opsm_s"
+   }
+  ]
+ },
+ "mission_dialogue": {
+  "elements": [
+   {
+    "id": "speaker + 3 lines",
+    "rect": [
+     13,
+     364,
+     572,
+     104
+    ],
+    "source": "message file 268-313; text 0x229994 at x=13,y=170 (field)"
+   }
+  ]
+ },
+ "pause": {
+  "elements": [
+   {
+    "id": "items",
+    "rect": [
+     192,
+     162,
+     256,
+     170
+    ],
+    "source": "original English art"
+   }
+  ]
+ },
+ "choice": {
+  "elements": [
+   {
+    "id": "location i_pan",
+    "rect": [
+     96,
+     8,
+     240,
+     60
+    ],
+    "source": "files 464-517"
+   },
+   {
+    "id": "question",
+    "rect": [
+     13,
+     364,
+     572,
+     50
+    ],
+    "source": "IMSTG overlay string"
+   },
+   {
+    "id": "options, 10-space indent",
+    "rect": [
+     52,
+     416,
+     200,
+     52
+    ],
+    "source": "same string; cursor is a sprite"
+   }
+  ]
+ }
+}

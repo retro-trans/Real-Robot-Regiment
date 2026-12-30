@@ -1,0 +1,15 @@
+# game data, emulator files and builds
+work/source/
+work/emu/
+work/output/
+*.bin
+!work/font/table.bin
+*.cue
+*.p2s
+# before/after sheets show original art; cache is rebuilt
+work/gfx/
+# working translation files: commit work/translation/en/json/*.en.json (tools/strip_jp.py)
+work/translation/en/*.txt
+incoming/
+work/playtests/
+__pycache__/
