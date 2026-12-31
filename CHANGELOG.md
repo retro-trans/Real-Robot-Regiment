@@ -1,9 +1,11 @@
 # Changelog
 
-## Repository - 2026-12-30
-No change to the game image.
+## 0.8.0 - 2026-12-31
+First public release. The disc image is the same as 0.1.1 (md5 `88ccd3910ef37b154691b88eb48d4b1c`, sha256 `480a32b4d244fdc74a21c5902e152980d0eb755de22304a8b5482f3b4a7a1414`).
 
-- Added README, licenses and social preview.
+- The patch file is now named `Real-Robot-Regiment-English-v0.8.0.xdelta`.
+- Added to Retro Trans Automatic.
+- Added README, licenses and social preview image.
 - A fresh clone can now be built: `script.py` reads the JSON translation when the `.txt` working files are absent, `script.py unpack` recreates them, and `build.py` creates its output folder. Checked from a clean copy: same image md5 as 0.1.1.
 - `package.sh` takes the xdelta3 path from `XDELTA3_EXE`. The old name `XDELTA` broke it, because xdelta3 reads that variable itself.
 

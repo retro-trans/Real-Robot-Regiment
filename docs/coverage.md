@@ -1,4 +1,5 @@
-# Coverage, build 0.1.1
+# Coverage, build 0.8.0
+The disc image of 0.8.0 is byte for byte the same as 0.1.1, so the tests of 0.1.1 below apply to it.
 
 ## Translation
 | Category | In scope | Done |

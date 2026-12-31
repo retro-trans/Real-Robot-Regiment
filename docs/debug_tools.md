@@ -22,7 +22,7 @@ Run from the project folder with `py -3.11` and `PYTHONIOENCODING=utf8`. The emu
 | `tools/playserve.py do RUNDIR CMD...` | send it commands and get a contact sheet: `4:circle 60` press and wait, `bot=1500` fight and read dialogue (saves every box as `cap/talkNNN.png`), `god=1 weak=20` easy wins, `save=` / `load=`, `units`, `full=NAME`. Full list at the top of the file |
 | `tools/uishots.py menu\|mission` | reference screens in `work/ui`; labels come from `layout.json` |
 
-## States (`work/emu/*.p2s`, made with 0.1.0: recreate before using `stagetest`, `modetest` or `missiontest` on 0.1.1)
+## States (`work/emu/*.p2s`, made with 0.1.0: recreate before using `stagetest`, `modetest` or `missiontest` on later builds)
 `n_title` title screen after a fresh boot; `n_sel` unit select of stage 0 loading; `title`, `o_sel` the same on the original disc; `ch1c` shortly before the first route choice. `cardA` is a blank card, `cardB` holds a system save.
 **A state keeps the old executable and tables in RAM. After every build, recreate `n_title` and `n_sel` from a fresh boot before trusting a test.**
 

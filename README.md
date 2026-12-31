@@ -14,7 +14,7 @@ The parts that most need a player are listed under [Status](#status).
 
 ## Play it
 
-**No patch has been published yet.** The current build is v0.1.1, and there is no release to download. The build covers:
+The latest release is **[v0.8.0](https://github.com/retro-trans/Real-Robot-Regiment/releases/tag/v0.8.0)**, the first public version. It covers:
 
 - All story, briefing, tutorial and in-mission dialogue: 4,981 lines.
 - Text in 331 pictures: menus, help, stage and location titles, unit and enemy names, command charts, results, rankings and credits.
@@ -23,28 +23,30 @@ The parts that most need a player are listed under [Status](#status).
 
 ### Apply
 
-The patch is made for this disc and no other:
+The easiest way is [Retro Trans](https://github.com/retro-trans/retro-trans-tools/releases/latest). Open **Automatic**, click
+**Refresh catalog**, select your Japanese `.bin` or a CHD of it, choose **Latest** and click **Patch**. Or patch it yourself:
 
 | Platform | Edition | Required input | Patch |
 | --- | --- | --- | --- |
-| PlayStation 2 (CD) | Original (SLPS-20072) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Real Robot Regiment (English v0.1.1).xdelta` (not published yet) |
+| PlayStation 2 (CD) | Original (SLPS-20072) | Japanese disc as one raw `.bin` (2352 bytes per sector) | `Real-Robot-Regiment-English-v0.8.0.xdelta` |
 
-Your Japanese `.bin` must match these values:
+The patch refuses a disc that does not match. Your Japanese `.bin` must have these values:
 
 | | |
 | --- | --- |
 | Size | 668,654,784 bytes |
 | SHA-1 | `daf0a672bde6fb282b9e8ca37feeb158e08d1f73` |
 | MD5 | `d4141a78207e1fc913655b36172078cb` |
+| SHA-256 | `a625334e3be0c720bae736a0774ad39dd081b5bc3e15abfa2bfd2986e6c4dbc2` |
 
 Use Delta Patcher, or xdelta3 on the command line:
 
-    xdelta3 -d -s "Real Robot Regiment (Japan).bin" "Real Robot Regiment (English v0.1.1).xdelta" "Real Robot Regiment (English v0.1.1).bin"
+    xdelta3 -d -s "Real Robot Regiment (Japan).bin" Real-Robot-Regiment-English-v0.8.0.xdelta "Real Robot Regiment (English v0.8.0).bin"
 
-The result must have the SHA-1 `7fd969776ed9c3efe6a9f4664b2acc4ec8d6829b`.
+The result must have the SHA-1 `7fd969776ed9c3efe6a9f4664b2acc4ec8d6829b`. If your emulator wants a `.cue`, put the one from the release next to it.
 
-**Start the patched game from a cold boot and load a memory card save.** Emulator save states from another version keep the old program in
-memory. Memory card saves carry over from v0.1.0 to v0.1.1. Saves made with the Japanese version have not been tested.
+**Start the patched game from a cold boot.** Emulator save states from the Japanese disc keep the old program in memory. Memory card saves
+made with the patch work. Saves made with the Japanese version have not been tested, so back up your memory card.
 
 ## Check the translation
 
@@ -75,7 +77,7 @@ bash tools/package.sh                                                           
 python tools/strip_jp.py                                                            # update the JSON files before a commit
 ```
 
-With no edits, this gives exactly the v0.1.1 disc above. The font has Latin letters and common Western European accents. Other
+With no edits, this gives exactly the v0.8.0 disc above. The font has Latin letters and common Western European accents. Other
 alphabets need new letters in `tools/font.py`.
 
 ## What is here
